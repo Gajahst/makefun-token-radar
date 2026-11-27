@@ -87,15 +87,15 @@ input:focus, select:focus, button:focus-visible, tr:focus-visible { outline: 2px
 .empty { text-align: center; color: var(--muted); padding: 40px; }
 .foot { color: var(--muted); font-size: 12px; margin: 12px 0 0; }
 
-.scrim { position: fixed; inset: 0; background: rgba(5, 7, 10, 0.55); opacity: 0; pointer-events: none; transition: opacity 0.15s; }
-.drawer { position: fixed; top: 0; right: 0; bottom: 0; width: min(780px, 100%); background: var(--panel); border-left: 1px solid var(--line);
+.scrim { position: fixed; inset: 0; background: rgba(5, 7, 10, 0.18); opacity: 0; pointer-events: none; transition: opacity 0.15s; }
+.drawer { position: fixed; top: 0; right: 0; bottom: 0; width: min(780px, 100%); background: var(--panel); border-left: 1px solid var(--line); box-shadow: -24px 0 48px rgba(0, 0, 0, 0.45);
   padding: 24px 32px 32px; overflow-y: auto; transform: translateX(100%); transition: transform 0.18s ease-out; }
 body.open .drawer { transform: none; }
 body.open .scrim { opacity: 1; pointer-events: auto; }
 .close { position: absolute; top: 20px; right: 24px; background: none; border: 1px solid var(--line); border-radius: 6px; padding: 4px 12px; color: var(--muted); cursor: pointer; }
 .kicker { margin: 0; font: 12px var(--mono); color: var(--amber); }
 .drawer h2 { margin: 4px 0 2px; font-size: 24px; letter-spacing: -0.01em; }
-.drawer h3 { margin: 24px 0 8px; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+.drawer h3 { margin: 16px 0 8px; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
 .drawer h3 .sub { text-transform: none; letter-spacing: 0; margin-left: 6px; }
 .chain, .steps { list-style: none; margin: 0; padding: 0; border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; }
 .chain li { display: grid; grid-template-columns: 130px 110px 1fr; gap: 12px; padding: 8px 14px; border-bottom: 1px solid var(--line); align-items: baseline; }
@@ -103,7 +103,7 @@ body.open .scrim { opacity: 1; pointer-events: auto; }
 .chain span { color: var(--muted); font-size: 13px; }
 .chain b { font: 600 13px var(--mono); text-align: right; }
 .chain em { font-style: normal; color: var(--muted); font-size: 12px; }
-.steps li { display: grid; grid-template-columns: 24px 1fr 64px 96px; gap: 12px; padding: 10px 14px; border-bottom: 1px solid var(--line); align-items: baseline; }
+.steps li { display: grid; grid-template-columns: 24px 1fr 64px 96px; gap: 12px; padding: 8px 14px; border-bottom: 1px solid var(--line); align-items: baseline; }
 .steps li:last-child { border-bottom: 0; }
 .steps .n { font: 600 12px var(--mono); color: var(--amber); }
 .steps p { margin: 0; font-size: 13px; }
